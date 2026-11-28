@@ -14,6 +14,24 @@
         "value": 100,
         "source": "Google Trends",
         "url": "https://trends.google.com/trends/explore?q=old%20money%20style%20herren&geo=DE"
+      },
+      {
+        "term": "old money style",
+        "value": 96,
+        "source": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?q=old%20money%20style&geo=DE"
+      },
+      {
+        "term": "winter style herren",
+        "value": 85,
+        "source": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?q=winter%20style%20herren&geo=DE"
+      },
+      {
+        "term": "casual style herren",
+        "value": 22,
+        "source": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?q=casual%20style%20herren&geo=DE"
       }
     ],
     "reddit": [],
@@ -32,27 +50,27 @@
       },
       {
         "term": "home assistant",
-        "value": 41,
+        "value": 38,
         "source": "Google Trends",
         "url": "https://trends.google.com/trends/explore?q=home%20assistant&geo=DE"
       },
       {
         "term": "smart home assistant",
-        "value": 41,
+        "value": 38,
         "source": "Google Trends",
         "url": "https://trends.google.com/trends/explore?q=smart%20home%20assistant&geo=DE"
       },
       {
         "term": "ikea home smart",
-        "value": 37,
+        "value": 33,
         "source": "Google Trends",
         "url": "https://trends.google.com/trends/explore?q=ikea%20home%20smart&geo=DE"
       },
       {
-        "term": "apple smart home",
-        "value": 25,
+        "term": "smart home app",
+        "value": 22,
         "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=apple%20smart%20home&geo=DE"
+        "url": "https://trends.google.com/trends/explore?q=smart%20home%20app&geo=DE"
       }
     ],
     "reddit": [],
@@ -77,21 +95,27 @@
       },
       {
         "term": "wohnung einrichten app",
-        "value": 78,
+        "value": 93,
         "source": "Google Trends",
         "url": "https://trends.google.com/trends/explore?q=wohnung%20einrichten%20app&geo=DE"
       },
       {
-        "term": "wohnung einrichten kosten",
-        "value": 42,
-        "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=wohnung%20einrichten%20kosten&geo=DE"
-      },
-      {
         "term": "1 zimmer wohnung einrichten",
-        "value": 39,
+        "value": 72,
         "source": "Google Trends",
         "url": "https://trends.google.com/trends/explore?q=1%20zimmer%20wohnung%20einrichten&geo=DE"
+      },
+      {
+        "term": "wohnung gemütlich einrichten",
+        "value": 57,
+        "source": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?q=wohnung%20gem%C3%BCtlich%20einrichten&geo=DE"
+      },
+      {
+        "term": "wohnung einrichten planer",
+        "value": 50,
+        "source": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?q=wohnung%20einrichten%20planer&geo=DE"
       }
     ],
     "reddit": [],
