@@ -16,20 +16,14 @@
         "url": "https://trends.google.com/trends/explore?q=old%20money%20style%20herren&geo=DE"
       },
       {
-        "term": "old money style",
-        "value": 96,
-        "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=old%20money%20style&geo=DE"
-      },
-      {
         "term": "winter style herren",
-        "value": 85,
+        "value": 83,
         "source": "Google Trends",
         "url": "https://trends.google.com/trends/explore?q=winter%20style%20herren&geo=DE"
       },
       {
         "term": "casual style herren",
-        "value": 22,
+        "value": 24,
         "source": "Google Trends",
         "url": "https://trends.google.com/trends/explore?q=casual%20style%20herren&geo=DE"
       }
@@ -49,28 +43,28 @@
         "url": "https://trends.google.com/trends/explore?q=bosch%20smart%20home&geo=DE"
       },
       {
-        "term": "home assistant",
-        "value": 38,
-        "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=home%20assistant&geo=DE"
-      },
-      {
         "term": "smart home assistant",
-        "value": 38,
+        "value": 37,
         "source": "Google Trends",
         "url": "https://trends.google.com/trends/explore?q=smart%20home%20assistant&geo=DE"
       },
       {
-        "term": "ikea home smart",
-        "value": 33,
+        "term": "home assistant",
+        "value": 36,
         "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=ikea%20home%20smart&geo=DE"
+        "url": "https://trends.google.com/trends/explore?q=home%20assistant&geo=DE"
       },
       {
-        "term": "smart home app",
+        "term": "smart home ikea",
+        "value": 33,
+        "source": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?q=smart%20home%20ikea&geo=DE"
+      },
+      {
+        "term": "smart home thermostat",
         "value": 22,
         "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=smart%20home%20app&geo=DE"
+        "url": "https://trends.google.com/trends/explore?q=smart%20home%20thermostat&geo=DE"
       }
     ],
     "reddit": [],
@@ -94,28 +88,34 @@
         "url": "https://trends.google.com/trends/explore?q=wohntrend%20goch&geo=DE"
       },
       {
-        "term": "wohnung einrichten app",
-        "value": 93,
+        "term": "app wohnung einrichten",
+        "value": 80,
         "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=wohnung%20einrichten%20app&geo=DE"
+        "url": "https://trends.google.com/trends/explore?q=app%20wohnung%20einrichten&geo=DE"
+      },
+      {
+        "term": "wohntrend wesel",
+        "value": 78,
+        "source": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?q=wohntrend%20wesel&geo=DE"
+      },
+      {
+        "term": "wohnung einrichten planer",
+        "value": 43,
+        "source": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?q=wohnung%20einrichten%20planer&geo=DE"
       },
       {
         "term": "1 zimmer wohnung einrichten",
-        "value": 72,
+        "value": 35,
         "source": "Google Trends",
         "url": "https://trends.google.com/trends/explore?q=1%20zimmer%20wohnung%20einrichten&geo=DE"
       },
       {
-        "term": "wohnung gemütlich einrichten",
-        "value": 57,
+        "term": "maisonette wohnung einrichten",
+        "value": 18,
         "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=wohnung%20gem%C3%BCtlich%20einrichten&geo=DE"
-      },
-      {
-        "term": "wohnung einrichten planer",
-        "value": 50,
-        "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=wohnung%20einrichten%20planer&geo=DE"
+        "url": "https://trends.google.com/trends/explore?q=maisonette%20wohnung%20einrichten&geo=DE"
       }
     ],
     "reddit": [],
