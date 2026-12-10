@@ -17,15 +17,15 @@
       },
       {
         "term": "winter style herren",
-        "value": 59,
+        "value": 69,
         "source": "Google Trends",
         "url": "https://trends.google.com/trends/explore?q=winter%20style%20herren&geo=DE"
       },
       {
-        "term": "stockholm style herren",
-        "value": 17,
+        "term": "vintage style herren",
+        "value": 35,
         "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=stockholm%20style%20herren&geo=DE"
+        "url": "https://trends.google.com/trends/explore?q=vintage%20style%20herren&geo=DE"
       }
     ],
     "reddit": [],
@@ -37,16 +37,16 @@
   "Tech & Gadgets": {
     "google": [
       {
-        "term": "bosch",
+        "term": "bosch smart home",
         "value": 100,
         "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=bosch&geo=DE"
+        "url": "https://trends.google.com/trends/explore?q=bosch%20smart%20home&geo=DE"
       },
       {
-        "term": "bosch smart home",
+        "term": "bosch",
         "value": 99,
         "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=bosch%20smart%20home&geo=DE"
+        "url": "https://trends.google.com/trends/explore?q=bosch&geo=DE"
       },
       {
         "term": "bosch home",
@@ -56,15 +56,15 @@
       },
       {
         "term": "ikea home smart",
-        "value": 58,
+        "value": 60,
         "source": "Google Trends",
         "url": "https://trends.google.com/trends/explore?q=ikea%20home%20smart&geo=DE"
       },
       {
-        "term": "smart home assistant",
+        "term": "home assistant",
         "value": 46,
         "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=smart%20home%20assistant&geo=DE"
+        "url": "https://trends.google.com/trends/explore?q=home%20assistant&geo=DE"
       }
     ],
     "reddit": [],
@@ -80,6 +80,12 @@
         "value": 100,
         "source": "Google Trends",
         "url": "https://trends.google.com/trends/explore?q=kleine%20wohnung%20einrichten&geo=DE"
+      },
+      {
+        "term": "wohnung einrichten app",
+        "value": 31,
+        "source": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?q=wohnung%20einrichten%20app&geo=DE"
       }
     ],
     "reddit": [],
