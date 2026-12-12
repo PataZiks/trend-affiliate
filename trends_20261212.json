@@ -8,7 +8,26 @@
     }
   },
   "Männer Mode": {
-    "google": [],
+    "google": [
+      {
+        "term": "old money style herren",
+        "value": 100,
+        "source": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?q=old%20money%20style%20herren&geo=DE"
+      },
+      {
+        "term": "casual style herren",
+        "value": 29,
+        "source": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?q=casual%20style%20herren&geo=DE"
+      },
+      {
+        "term": "stockholm style herren",
+        "value": 12,
+        "source": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?q=stockholm%20style%20herren&geo=DE"
+      }
+    ],
     "reddit": [],
     "amazon_links": {
       "search": "https://www.amazon.de/s?k=Herren%20Mode%20Trend&tag=DEIN-TAG-21&rh=n:77028031",
@@ -18,34 +37,34 @@
   "Tech & Gadgets": {
     "google": [
       {
-        "term": "bosch home",
-        "value": 100,
-        "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=bosch%20home&geo=DE"
-      },
-      {
         "term": "smart home bosch",
-        "value": 99,
+        "value": 100,
         "source": "Google Trends",
         "url": "https://trends.google.com/trends/explore?q=smart%20home%20bosch&geo=DE"
       },
       {
-        "term": "bosch",
-        "value": 97,
+        "term": "ikea smart home",
+        "value": 59,
         "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=bosch&geo=DE"
-      },
-      {
-        "term": "ikea home smart",
-        "value": 63,
-        "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=ikea%20home%20smart&geo=DE"
+        "url": "https://trends.google.com/trends/explore?q=ikea%20smart%20home&geo=DE"
       },
       {
         "term": "smart home assistant",
-        "value": 48,
+        "value": 47,
         "source": "Google Trends",
         "url": "https://trends.google.com/trends/explore?q=smart%20home%20assistant&geo=DE"
+      },
+      {
+        "term": "home assistant",
+        "value": 47,
+        "source": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?q=home%20assistant&geo=DE"
+      },
+      {
+        "term": "smart home app",
+        "value": 29,
+        "source": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?q=smart%20home%20app&geo=DE"
       }
     ],
     "reddit": [],
@@ -55,7 +74,20 @@
     }
   },
   "Home & Living": {
-    "google": [],
+    "google": [
+      {
+        "term": "kleine wohnung einrichten",
+        "value": 100,
+        "source": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?q=kleine%20wohnung%20einrichten&geo=DE"
+      },
+      {
+        "term": "wohnung neu einrichten",
+        "value": 41,
+        "source": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?q=wohnung%20neu%20einrichten&geo=DE"
+      }
+    ],
     "reddit": [],
     "amazon_links": {
       "search": "https://www.amazon.de/s?k=Wohndeko%20Trend&tag=DEIN-TAG-21&rh=n:3167641",
