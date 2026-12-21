@@ -10,10 +10,10 @@
   "Männer Mode": {
     "google": [
       {
-        "term": "old money style herren",
+        "term": "casual style herren",
         "value": 100,
         "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=old%20money%20style%20herren&geo=DE"
+        "url": "https://trends.google.com/trends/explore?q=casual%20style%20herren&geo=DE"
       }
     ],
     "reddit": [],
@@ -32,15 +32,15 @@
       },
       {
         "term": "bosch",
-        "value": 99,
+        "value": 100,
         "source": "Google Trends",
         "url": "https://trends.google.com/trends/explore?q=bosch&geo=DE"
       },
       {
-        "term": "ikea smart home",
+        "term": "ikea home smart",
         "value": 55,
         "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=ikea%20smart%20home&geo=DE"
+        "url": "https://trends.google.com/trends/explore?q=ikea%20home%20smart&geo=DE"
       },
       {
         "term": "smart home assistant",
@@ -70,10 +70,10 @@
         "url": "https://trends.google.com/trends/explore?q=kleine%20wohnung%20einrichten&geo=DE"
       },
       {
-        "term": "1 zimmer wohnung einrichten",
-        "value": 24,
+        "term": "wohnung einrichten ideen",
+        "value": 69,
         "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=1%20zimmer%20wohnung%20einrichten&geo=DE"
+        "url": "https://trends.google.com/trends/explore?q=wohnung%20einrichten%20ideen&geo=DE"
       }
     ],
     "reddit": [],
