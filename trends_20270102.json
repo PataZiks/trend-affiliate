@@ -14,6 +14,12 @@
         "value": 100,
         "source": "Google Trends",
         "url": "https://trends.google.com/trends/explore?q=old%20money%20style%20herren&geo=DE"
+      },
+      {
+        "term": "old money style",
+        "value": 99,
+        "source": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?q=old%20money%20style&geo=DE"
       }
     ],
     "reddit": [],
@@ -31,28 +37,28 @@
         "url": "https://trends.google.com/trends/explore?q=bosch%20smart%20home&geo=DE"
       },
       {
-        "term": "ikea home smart",
-        "value": 76,
+        "term": "ikea smart home",
+        "value": 78,
         "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=ikea%20home%20smart&geo=DE"
+        "url": "https://trends.google.com/trends/explore?q=ikea%20smart%20home&geo=DE"
+      },
+      {
+        "term": "home assistant",
+        "value": 57,
+        "source": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?q=home%20assistant&geo=DE"
       },
       {
         "term": "smart home assistant",
-        "value": 57,
+        "value": 56,
         "source": "Google Trends",
         "url": "https://trends.google.com/trends/explore?q=smart%20home%20assistant&geo=DE"
       },
       {
-        "term": "apple smart home",
-        "value": 36,
+        "term": "smart home apple",
+        "value": 35,
         "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=apple%20smart%20home&geo=DE"
-      },
-      {
-        "term": "apple home",
-        "value": 36,
-        "source": "Google Trends",
-        "url": "https://trends.google.com/trends/explore?q=apple%20home&geo=DE"
+        "url": "https://trends.google.com/trends/explore?q=smart%20home%20apple&geo=DE"
       }
     ],
     "reddit": [],
@@ -70,8 +76,14 @@
         "url": "https://trends.google.com/trends/explore?q=kleine%20wohnung%20einrichten&geo=DE"
       },
       {
+        "term": "wohnung einrichten app",
+        "value": 63,
+        "source": "Google Trends",
+        "url": "https://trends.google.com/trends/explore?q=wohnung%20einrichten%20app&geo=DE"
+      },
+      {
         "term": "wohnung einrichten ideen",
-        "value": 42,
+        "value": 43,
         "source": "Google Trends",
         "url": "https://trends.google.com/trends/explore?q=wohnung%20einrichten%20ideen&geo=DE"
       }
